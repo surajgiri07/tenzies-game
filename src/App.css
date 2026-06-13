@@ -1,0 +1,82 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Inter, sans-serif;
+    background: linear-gradient(135deg, #0b2434, #1b3a57);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* GAME BOARD */
+main {
+    background-color: #f9f9f9;
+    width: 460px;
+    min-height: 460px;
+    border-radius: 12px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* ❗ FIX: your class name is div-container */
+.div-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* DIE BUTTON */
+.die {
+    width: 55px;
+    height: 55px;
+    border-radius: 10px;
+    border: none;
+    font-size: 1.3rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+    transition: all 0.2s ease;
+}
+
+.die:hover {
+    transform: scale(1.05);
+}
+
+.die:active {
+    transform: scale(0.95);
+}
+
+/* ROLL BUTTON */
+.button {
+    margin-top: 10px;
+    background: linear-gradient(135deg, #5035ff, #6a4dff);
+    color: white;
+    border: none;
+    padding: 12px 32px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(80,53,255,0.3);
+    transition: all 0.2s ease;
+    margin-bottom: 180px;
+}
+
+.button:hover {
+    transform: translateY(-2px);
+}
+
+.button:active {
+    transform: translateY(1px);
+}
